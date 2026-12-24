@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36821328/README.md)
 # Lean 4 formalisation of "The I-Ching table as an extremal Latin square"
 
 This repository contains a Lean 4 formalisation of the results proved in
@@ -81,8 +80,10 @@ Two statements are formalised in a restricted or decomposed form: Lemma 2.5
 for the nets of Latin squares only, and Proposition 4.30 through its
 ingredients rather than as one inequality between minimum distances.
 
-## How the file was written
+## Use of AI tools
 
-The Lean code was written with the assistance of an AI system (Claude,
-Anthropic) and compiled and checked by the author. Its correctness does not
-depend on how it was written: it is established by the Lean kernel.
+The Lean code was drafted with Claude Fable 5.2 (Anthropic) and compiled and
+debugged with Claude Code (Anthropic, model Claude Opus 5.6). The author has
+checked the mathematical content and takes full responsibility for it. The
+correctness of the formalised statements is established by the Lean kernel and
+does not depend on how the code was written.
