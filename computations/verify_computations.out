@@ -1,0 +1,78 @@
+
+== Order 4: Example 3.7, Table 1, Remark 4.22, Example 4.32 ==
+[PASS] C_RC(2) weight distribution (Example 3.7): computed [1, 0, 0, 0, 36, 0, 96, 0, 246, 0, 96, 0, 36, 0, 0, 0, 1]
+[PASS] Table 1, dyadic: computed {'h': 2, 'rank': 8, 'k': 8, 'd': 4, 'A4': 12, 'kd': 8, 'dd': 4, 'hull': 6}
+[PASS] A_4(C_L) = I(L), dyadic: computed 12
+[PASS] C_RCD(2) weight distribution (Example 3.7): computed [1, 0, 0, 0, 12, 0, 64, 0, 102, 0, 64, 0, 12, 0, 0, 0, 1]
+[PASS] C_RCD(2)^perp weight distribution (Example 3.7): computed [1, 0, 0, 0, 12, 0, 64, 0, 102, 0, 64, 0, 12, 0, 0, 0, 1]
+[PASS] Remark 4.22, dyadic: (weight-4 words of the dual, lines, intercalates, others meeting a line oddly): computed (12, 12, 0, 0)
+[PASS] Example 4.32, d(Hull), dyadic: computed 6
+[PASS] Table 1, Z4: computed {'h': 1, 'rank': 9, 'k': 7, 'd': 4, 'A4': 4, 'kd': 9, 'dd': 4, 'hull': 7}
+[PASS] A_4(C_L) = I(L), Z4: computed 4
+[PASS] Remark 4.22, Z4: (weight-4 words of the dual, lines, intercalates, others meeting a line oddly): computed (28, 12, 4, 12)
+[PASS] Example 4.32, d(Hull), Z4: computed 4
+[PASS] Z4: C_L self-orthogonal (dim Hull = dim C_L): computed 7
+
+== Order 8: Table 2, Examples 4.18 and 4.32, Remark 4.39 ==
+[PASS] Table 2, N2 loop: computed (0, 7, 22, 42, 6, 0, 19, 20)
+[PASS]   N2 loop: A_4(C_L) = I(L): computed 0
+[PASS]   N2 loop: d(C_L^perp): computed 8
+[PASS]   N2 loop: weight of 1_R + 1_C + 1_T (concurrent, not concurrent): computed ({22}, {18})
+[PASS]   Example 4.18: A_6 of C_L: computed 296
+[PASS]   Example 4.18: dual parameters [64, k, d]: computed (22, 8)
+[PASS]   Example 4.32, N2 loop: (d(Hull), number of minimum weight words): computed (16, 136)
+[PASS] Table 2, Z8: computed (1, 6, 21, 43, 4, 16, 18, 19)
+[PASS]   Z8: A_4(C_L) = I(L): computed 16
+[PASS]   Z8: d(C_L^perp): computed 8
+[PASS]   Z8: weight of 1_R + 1_C + 1_T (concurrent, not concurrent): computed ({22}, {18})
+[PASS]   Example 4.32, Z8: (d(Hull), number of minimum weight words): computed (16, 156)
+[PASS] Table 2, Z4xZ2: computed (2, 5, 20, 44, 4, 48, 17, 18)
+[PASS]   Z4xZ2: A_4(C_L) = I(L): computed 48
+[PASS]   Z4xZ2: d(C_L^perp): computed 8
+[PASS]   Z4xZ2: weight of 1_R + 1_C + 1_T (concurrent, not concurrent): computed ({22}, {18})
+[PASS]   Example 4.32, Z4xZ2: (d(Hull), number of minimum weight words): computed (16, 124)
+[PASS] Table 2, D4: computed (2, 5, 20, 44, 4, 80, 17, 18)
+[PASS]   D4: A_4(C_L) = I(L): computed 80
+[PASS]   D4: d(C_L^perp): computed 8
+[PASS]   D4: weight of 1_R + 1_C + 1_T (concurrent, not concurrent): computed ({22}, {18})
+[PASS] Table 2, Q8: computed (2, 5, 20, 44, 4, 16, 17, 18)
+[PASS]   Q8: A_4(C_L) = I(L): computed 16
+[PASS]   Q8: d(C_L^perp): computed 8
+[PASS]   Q8: weight of 1_R + 1_C + 1_T (concurrent, not concurrent): computed ({22}, {18})
+[PASS] Table 2, F_2^3: computed (3, 4, 19, 45, 4, 112, 16, 17)
+[PASS]   F_2^3: A_4(C_L) = I(L): computed 112
+[PASS]   F_2^3: d(C_L^perp): computed 8
+[PASS]   F_2^3: weight of 1_R + 1_C + 1_T (concurrent, not concurrent): computed ({22}, {18})
+[PASS]   Example 4.32, F_2^3: (d(Hull), number of minimum weight words): computed (16, 84)
+
+== The square L* of Theorem 4.23 (q = 8, 16, 32) and Example 4.32 ==
+[PASS] q = 8: 2-rank of the net of L*: computed 20
+[PASS] q = 8: (number of intercalates of L* in the span of the lines, the only one is the swapped intercalate): computed (1, True)
+[PASS] q = 8: (d, A_d) of the dual of L*, by full enumeration: computed (4, 1)
+[PASS] q = 8: (d, A_d) of Hull(C_L*), by full enumeration: computed (4, 1)
+[PASS] q = 8: the hull word of weight 4 is the swapped intercalate: computed 0
+[PASS] q = 16: 2-rank of the net of L*: computed 43
+[PASS] q = 16: (number of intercalates of L* in the span of the lines, the only one is the swapped intercalate): computed (1, True)
+[PASS] q = 32: 2-rank of the net of L*: computed 90
+[PASS] q = 32: (number of intercalates of L* in the span of the lines, the only one is the swapped intercalate): computed (1, True)
+
+== 60 random Latin squares of order 8 (seed 2026) ==
+   2-ranks occurring: [22]
+[PASS] d(C_L^perp) for all sampled squares: computed [8]
+
+== Order 6: Example 4.36 ==
+[PASS] number of reduced Latin squares of order 6: computed 9408
+[PASS] number of isotopy classes: computed 22
+[PASS] the classes cover all reduced squares: computed 9408
+[PASS] classes with h(L) = 1: computed 6
+[PASS] h = 1  <=>  rank 15  <=>  subsquare of order 3  <=>  Hull = H_2: computed True
+[PASS] dim H_2 over the 22 classes: computed [13]
+[PASS] dim C_2(N_3) over the 22 classes: computed [15, 15, 15, 15, 15, 15, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16, 16]
+[PASS] dim Hull in the other sixteen classes: computed [14]
+[PASS] transversals in the six exceptional classes: computed [False, False, False, False, False, False]
+[PASS] Z_6 and S_3 lie in exceptional classes: computed (True, True)
+
+== Remark 4.7: 2-ranks of the dyadic 3-nets ==
+[PASS] rank_2 N_3 for q = 4, 8, 16: computed [8, 19, 42]
+
+63 of 63 checks passed.
