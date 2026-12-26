@@ -17,6 +17,7 @@ the paper quotes from the literature are not formalised; see "Scope" below.
 | `Axioms.lean` | `#print axioms` for 101 main theorems |
 | `CORRESPONDENCE.md` | paper statement ↔ Lean theorem, with the differences between the two |
 | `REMOVED.md` | the 35 superseded declarations removed from the development file |
+| `computations/verify_computations.py` | recomputes the numerical statements of the paper (examples, tables, the squares $L^*$, order 6); `verify_computations.out` is its output |
 | `lean-toolchain`, `lakefile.toml` | Lean and Mathlib versions |
 
 ## Versions
@@ -40,6 +41,19 @@ lake build Axioms
 The first command downloads the precompiled Mathlib, the second checks
 `IChingGeneral.lean`, and the third prints the axioms used by the 101 theorems
 listed in `Axioms.lean`.
+
+## Numerical statements
+
+The examples and tables of the paper are not part of the Lean formalisation.
+They can be recomputed with
+
+```
+python3 computations/verify_computations.py
+```
+
+(Python 3.9+ and NumPy, a few seconds). The script prints PASS or FAIL for each
+statement; the methods are described at the head of the file. The sample of
+random Latin squares of order 8 is generated with a fixed seed.
 
 ## What the check means
 
@@ -87,3 +101,4 @@ debugged with Claude Code (Anthropic, model Claude Opus 5.6). The author has
 checked the mathematical content and takes full responsibility for it. The
 correctness of the formalised statements is established by the Lean kernel and
 does not depend on how the code was written.
+
