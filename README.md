@@ -3,7 +3,11 @@
 This repository contains a Lean 4 formalisation of the results proved in
 
 > Jon-Lark Kim, *The I-Ching table as an extremal Latin square: dimension,
-> minimum weight and hulls of binary codes*.
+> minimum weight and hulls of binary codes*,
+> [arXiv:2612.42922](https://arxiv.org/abs/2612.42922).
+
+The version of this repository described in the paper (release `v1.0.0`) is
+archived at <https://doi.org/10.5281/zenodo.25661056>.
 
 The numbered statements of Sections 2–4 of the paper whose proofs are given in
 the paper are formalised in the single file `IChingGeneral.lean`. Results that
@@ -101,4 +105,7 @@ debugged with Claude Code (Anthropic, model Claude Opus 5.6). The author has
 checked the mathematical content and takes full responsibility for it. The
 correctness of the formalised statements is established by the Lean kernel and
 does not depend on how the code was written.
+
+
+
 
